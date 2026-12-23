@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the Hexagon preprint and the Zenodo proof companion when using these results."
+title: "Regular real embeddings of three minimally rigid graphs in three dimensions"
+authors:
+  - family-names: Kanaan
+    given-names: Daniel
+    orcid: "https://orcid.org/0009-0006-5641-1345"
+version: "4"
+url: "https://hexagonmath.org/2612.05997"
+preferred-citation:
+  type: article
+  title: "Regular real embeddings of three minimally rigid graphs in three dimensions"
+  authors:
+    - family-names: Kanaan
+      given-names: Daniel
+      orcid: "https://orcid.org/0009-0006-5641-1345"
+  year: 2026
+  url: "https://hexagonmath.org/2612.05997"
+  notes: "Preprint, hexagon:2612.05997. Proof companion: https://doi.org/10.5281/zenodo.25529634."
