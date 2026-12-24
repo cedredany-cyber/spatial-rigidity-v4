@@ -10,6 +10,14 @@ This repository is the bibliographic and reproducibility index for the 2026 prep
 - [How to reproduce the certificate checks](REPRODUCIBILITY.md)
 - [Citation](CITATION.cff)
 
+## Abstract
+
+How many distinct shapes can a rigid graph have in three dimensions when all its edge lengths are fixed? For the eight-vertex minimally rigid graph G160, Daniel Kanaan proves that the maximum number of regular real embeddings is 160. Three different assignments of squared edge lengths each attain this maximum. The paper also certifies at least 384 regular real embeddings of G448 and at least 1,280 of G1664. Each count uses one length assignment on a labelled graph. Translations and proper rotations are identified, while mirror images count separately. The proof companion provides exact arithmetic checks in Python and formal verification in Lean 4.
+
+**Keywords** — rigidity theory, minimally rigid graphs, real embeddings, spatial graph realizations, distance geometry, bar-and-joint frameworks, computer-assisted proofs, Lean 4.
+
+[Résumé en français](README.fr.md)
+
 ## Results in the preprint
 
 | Label | Graph code (paper convention) | Vertices | Regular real embeddings |
