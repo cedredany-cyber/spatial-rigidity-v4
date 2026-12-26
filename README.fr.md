@@ -2,8 +2,8 @@
 
 Daniel Kanaan, chercheur indépendant, France — [ORCID](https://orcid.org/0009-0006-5641-1345).
 
-- [Prépublication Hexagon](https://hexagonmath.org/2612.05997)
-- [Archive de preuves Zenodo](https://doi.org/10.5281/zenodo.25529634)
+- [Prépublication sur Hexagon (v2)](https://hexagonmath.org/2612.05997v2)
+- [Archive de preuves sur Zenodo (version 4)](https://doi.org/10.5281/zenodo.25529634)
 - [Reproduction en Python et Lean (anglais)](REPRODUCIBILITY.md)
 
 ## Résumé
@@ -17,3 +17,9 @@ La vérification formelle a des dépendances de calcul explicitées dans l'archi
 Le projet a été conçu et dirigé par Daniel Kanaan, notamment à partir de ses recherches antérieures sur les singularités et l'algèbre de Grassmann-Cayley. ChatGPT a contribué substantiellement aux constructions, preuves, calculs, programmes, formalisation et rédaction. Voir l'article pour la déclaration complète.
 
 Ce dépôt est un index de références, non une nouvelle publication et non une redistribution des fichiers de preuves. Les licences applicables sont celles des notices d'origine et les conditions du service. Les travaux non publiés n'y figurent pas.
+
+## Autres travaux de Daniel Kanaan
+
+[Reconstruction des polytopes convexes](https://hexagonmath.org/2612.08003v1) · [Preuves Lean sur GitHub](https://github.com/cedredany-cyber/winter-polytopes)
+
+[Toutes les prépublications sur Hexagon](https://hexagonmath.org/users/user_a40399c6-9101-4e17-8327-a3421d6d1769)
