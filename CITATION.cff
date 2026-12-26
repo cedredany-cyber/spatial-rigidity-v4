@@ -6,7 +6,8 @@ authors:
     given-names: Daniel
     orcid: "https://orcid.org/0009-0006-5641-1345"
 version: "4"
-url: "https://hexagonmath.org/2612.05997"
+repository-code: "https://github.com/cedredany-cyber/spatial-rigidity-v4"
+url: "https://hexagonmath.org/2612.05997v2"
 abstract: "Bibliographic index and reproduction guide for Daniel Kanaan's preprint on regular real embeddings of G160, G448 and G1664 in three dimensions."
 keywords:
   - rigidity theory
@@ -36,5 +37,5 @@ preferred-citation:
       given-names: Daniel
       orcid: "https://orcid.org/0009-0006-5641-1345"
   year: 2026
-  url: "https://hexagonmath.org/2612.05997"
-  notes: "Preprint, hexagon:2612.05997. Proof companion: https://doi.org/10.5281/zenodo.25529634."
+  url: "https://hexagonmath.org/2612.05997v2"
+  notes: "Preprint, hexagon:2612.05997v2. Proof companion: https://doi.org/10.5281/zenodo.25529634."
