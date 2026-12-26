@@ -1,4 +1,4 @@
-# Reproducibility — preprint V4
+# Reproducing the checks for [Hexagon 2612.05997v2](https://hexagonmath.org/2612.05997v2) with [proof archive v4](https://doi.org/10.5281/zenodo.25529634)
 
 Start with the publication and the corresponding proof companion at Zenodo (links on the main README). Download the companion and the matching English TeX source archive from the authoritative records, subject to their permissions. Inspect the archive before execution.
 
