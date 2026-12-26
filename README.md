@@ -3,9 +3,9 @@
 **Daniel Kanaan** — Independent researcher, France  
 [ORCID 0009-0006-5641-1345](https://orcid.org/0009-0006-5641-1345)
 
-This repository is the bibliographic and reproducibility index for the 2026 preprint, revision 4.
+This guide links the second Hexagon version of the preprint to version 4 of the proof archive.
 
-- **Preprint:** [Hexagon Mathematics — hexagon:2612.05997](https://hexagonmath.org/2612.05997)
+- **Preprint:** [Hexagon Mathematics — hexagon:2612.05997v2](https://hexagonmath.org/2612.05997v2)
 - **Proof companion:** [Zenodo — 10.5281/zenodo.25529634](https://doi.org/10.5281/zenodo.25529634)
 - [How to reproduce the certificate checks](REPRODUCIBILITY.md)
 - [Citation](CITATION.cff)
@@ -43,3 +43,9 @@ ChatGPT contributed substantially to the mathematical constructions, proofs, num
 The preprint and the companion archive remain at their respective authoritative records. Consult their displayed licences and terms. The underlying manuscript, source code and proof archive are not redistributed or relicensed by this index. No MIT, GPL, Apache or other open-source licence is granted for those works by this repository. GitHub's applicable terms govern the index itself.
 
 Please cite the preprint and the version-specific proof record when discussing or reproducing these results. Mathematical questions and reports of errors are welcome. No new or unpublished research is included here.
+
+## More work by Daniel Kanaan
+
+[Convex polytopes from edge lengths and normal cone masses](https://hexagonmath.org/2612.08003v1) · [Lean proofs on GitHub](https://github.com/cedredany-cyber/winter-polytopes)
+
+[All preprints on Hexagon](https://hexagonmath.org/users/user_a40399c6-9101-4e17-8327-a3421d6d1769)
