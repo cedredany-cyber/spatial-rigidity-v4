@@ -1,0 +1,79 @@
+version: v0.4
+project:
+  name: Sharp regular real embedding count for the labelled graph G160 in three dimensions
+  description: The graph encoded by 49724126 has eight labelled vertices and eighteen bars. Its
+    maximum number of inequivalent regular injective real placements for a single vector of positive
+    squared lengths is 160. We identify translations and proper rotations. A 161st class is impossible
+    once 160 classes have full rigidity rank, even if the putative additional placement is singular.
+    One explicit integer table from the earlier proof companion attains the maximum and has exactly
+    160 real classes, all minimally infinitesimally rigid.
+  authors:
+  - Daniel Kanaan
+  responsible_maintainers:
+  - Daniel Kanaan
+  license: CC-BY-NC-SA-4.0
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 52C25
+sources:
+- title: Regular real embeddings of three minimally rigid graphs in three dimensions
+  authors:
+  - Daniel Kanaan
+  type: paper
+  relationship: formalizes
+  note: The G160 maximum in Theorem 1 and the regular upper bound in Proposition 3. The proof
+    of attainment uses an earlier table in the formal companion.
+  id: https://hexagonmath.org/2612.05997v2
+  author_endorsement: participated
+  location: Theorem 1 (the G160 maximum), regular upper bound in Proposition 3
+related_formalizations:
+- id: https://doi.org/10.5281/zenodo.25529634
+  relationship: adapts
+  note: The graph-specific proof and the explicit historical table come from the 45 source modules
+    reachable from Maximum.lean in revision 4. This port uses Lean 4.36 public modules and a separate
+    statement file.
+automation:
+  methods:
+  - method: agent
+    tool_setup: OpenAI ChatGPT contributed to constructions, proofs, numerical searches, verification,
+      Lean formalization and drafting, under Daniel Kanaan's direction. OpenAI Codex prepared
+      this module port, statement file and local checks.
+review:
+  status: agent-reviewed
+  notes: AI-assisted internal review of the selected claims and their dependencies. No independent
+    human peer review or Palomar approval is claimed.
+status:
+  scope: The four target declarations are G160.graph_identity, G160.no_extra, G160.maximum and
+    G160.exact_count. The only permitted axioms are propext, Quot.sound and Classical.choice.
+    Each count uses the same squared lengths across every representative. Labels are fixed. Edges
+    may cross.
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+fidelity:
+  divergences: This selection does not establish the three separate S, E and F complex exhaustion
+    claims, the G448 and G1664 lower bounds, or their gluing and growth consequences. These parts
+    of the original formalization rely on generated axioms for compiled finite checks and are
+    outside this project. No upper bound on the number of singular classes alone is claimed.
+alignment:
+  statements:
+  - source: Graph identity (Theorem 1)
+    lean: G160.graph_identity
+    module: DKSpatial.Solution
+    status: proved_locally
+  - source: No extra real class after 160 regular classes (Proposition 3)
+    lean: G160.no_extra
+    module: DKSpatial.Solution
+    status: proved_locally
+  - source: Regular maximum 160 (Theorem 1)
+    lean: G160.maximum
+    module: DKSpatial.Solution
+    status: proved_locally
+  - source: Explicit earlier witness in Maximum.lean attaining Theorem 1
+    lean: G160.exact_count
+    module: DKSpatial.Solution
+    status: proved_locally

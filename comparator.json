@@ -1,0 +1,15 @@
+{
+  "challenge_module": "DKSpatial.Challenge",
+  "solution_module": "DKSpatial.Solution",
+  "theorem_names": [
+    "G160.graph_identity",
+    "G160.no_extra",
+    "G160.maximum",
+    "G160.exact_count"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
