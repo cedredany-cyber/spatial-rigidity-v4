@@ -1,0 +1,96 @@
+version: v0.4
+project:
+  name: Lower bounds for regular real placements of four labelled graphs in three dimensions
+  description: Each of four explicitly encoded graphs has an assignment of positive rational
+    squared bar lengths with many regular, injective placements in real three-space. The
+    lower bounds are 416 for G448 on nine vertices, 1440 for G1664 on ten, 4544 for
+    H11 on eleven and 14848 for H12 on twelve. For each graph every placement uses
+    the same assignment. Equivalence means translation and proper rotation with labels
+    fixed. Each squared length differential is surjective, and bar crossings are allowed.
+    No restriction on the ratio of bar lengths or optimality claim is imposed.
+  authors:
+  - Daniel Kanaan
+  responsible_maintainers:
+  - Daniel Kanaan
+  license: CC-BY-NC-SA-4.0
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 52C25
+sources:
+- title: Regular real embeddings of five minimally rigid graphs in three dimensions
+  authors:
+  - Daniel Kanaan
+  type: paper
+  relationship: formalizes
+  location: Revision 3 draft, Theorem 1, rows 2 through 5
+  note: Unpublished working manuscript. The exact graph codes, endpoints and
+    squared lengths are restated in the independent Challenge module.
+- title: Regular real embeddings of three minimally rigid graphs in three dimensions
+  authors:
+  - Daniel Kanaan
+  type: paper
+  relationship: adapts
+  id: https://hexagonmath.org/2612.05997v2
+  note: The earlier bounds were 384 for G448 and 1280 for G1664. The present work
+    supplies different assignments and adds two graphs.
+related_formalizations:
+- id: https://doi.org/10.5281/zenodo.25529634
+  relationship: adapts
+  note: Uses and extends components of the earlier spatial rigidity companion, including
+    analytic and geometric arguments. The new finite checks use Lean kernel reductions.
+- id: https://github.com/cedredany-cyber/spatial-rigidity-v4/tree/f15cc6b196aac7db999d1b243eb830e3f7479855
+  relationship: other
+  note: Earlier G160 port used as a model for the packaging and comparison process.
+    The G160 maximum is outside this selection.
+- id: https://hexagonmath.org/2612.00246v2
+  relationship: other
+  note: I. Besevic reports an earlier G1664 lower bound of 780. Cited for comparison only.
+- id: https://hexagonmath.org/2612.00798v1
+  relationship: other
+  note: I. Besevic reports an earlier G1664 lower bound of 792. Cited for comparison only.
+automation:
+  methods:
+  - method: agent
+    tool_setup: Daniel Kanaan conceived and directed the project, guided changes
+      of representation and required explicit checks. Under his direction, OpenAI
+      ChatGPT and Codex contributed to constructions, numerical searches, proof
+      arguments, Lean code, certificate generation and checking, writing and the
+      module port. No independent review is implied.
+  - method: other
+    tool_setup: Explicit integer bounds are reduced in Lean using decide +kernel.
+      Candidate data generated outside Lean must satisfy the formal hypotheses.
+review:
+  status: unchecked
+  notes: Internal development checks only. Independent review remains outstanding.
+status:
+  scope: Four lower bounds at fixed rational squared lengths, each paired with an
+    adjacency code identity. The comparison targets are listed under alignment.
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+fidelity:
+  divergences: The targets only cover the four indicated lower bounds and code
+    identities. Generic minimal rigidity, upper bounds, G160, gluing and asymptotic
+    growth are outside this selection. The targets do not assert novelty.
+alignment:
+  statements:
+  - source: Theorem 1, row 2 (G448)
+    lean: DKRealBounds.G448_at_least_416
+    module: DKRealBounds.Solution
+    status: proved_locally
+  - source: Theorem 1, row 3 (G1664)
+    lean: DKRealBounds.G1664_at_least_1440
+    module: DKRealBounds.Solution
+    status: proved_locally
+  - source: Theorem 1, row 4 (H11)
+    lean: DKRealBounds.H11_at_least_4544
+    module: DKRealBounds.Solution
+    status: proved_locally
+  - source: Theorem 1, row 5 (H12)
+    lean: DKRealBounds.H12_at_least_14848
+    module: DKRealBounds.Solution
+    status: proved_locally

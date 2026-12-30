@@ -1,0 +1,15 @@
+{
+  "challenge_module": "DKRealBounds.Challenge",
+  "solution_module": "DKRealBounds.Solution",
+  "theorem_names": [
+    "DKRealBounds.G448_at_least_416",
+    "DKRealBounds.G1664_at_least_1440",
+    "DKRealBounds.H11_at_least_4544",
+    "DKRealBounds.H12_at_least_14848"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

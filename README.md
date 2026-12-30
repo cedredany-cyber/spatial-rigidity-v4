@@ -1,51 +1,42 @@
-# Regular real embeddings of three minimally rigid graphs in three dimensions
+# Regular real placements of four labelled spatial graphs
 
-**Daniel Kanaan** — Independent researcher, France  
-[ORCID 0009-0006-5641-1345](https://orcid.org/0009-0006-5641-1345)
+Each row specifies a different graph. Every placement counted within a row uses exactly the same squared bar lengths. The right column names the declaration in the `DKRealBounds` namespace.
 
-This guide links the second Hexagon version of the preprint to version 4 of the proof archive.
+| Graph | Vertices | Bars | Adjacency code | At least | Theorem |
+|---|---:|---:|---:|---:|---|
+| G448 | 9 | 21 | 4076665507 | 416 | `G448_at_least_416` |
+| G1664 | 10 | 24 | 4894450217603 | 1,440 | `G1664_at_least_1440` |
+| H11 | 11 | 27 | 4757741092229149 | 4,544 | `H11_at_least_4544` |
+| H12 | 12 | 30 | 9771834600355791331 | 14,848 | `H12_at_least_14848` |
 
-- **Preprint:** [Hexagon Mathematics — hexagon:2612.05997v2](https://hexagonmath.org/2612.05997v2)
-- **Proof companion:** [Zenodo — 10.5281/zenodo.25529634](https://doi.org/10.5281/zenodo.25529634)
-- [How to reproduce the certificate checks](REPRODUCIBILITY.md)
-- [Citation](CITATION.cff)
+## Reading the claims
 
-## Abstract
+[Challenge.lean](DKRealBounds/Challenge.lean) lists both endpoints of every bar and the exact positive rational value of its squared length, interpreted over the real numbers. Vertex indices start at zero. The adjacency code reads the strict upper triangle row by row with the most significant bit first, padding leading zeros to the number of possible pairs.
 
-How many distinct shapes can a rigid graph have in three dimensions when all its edge lengths are fixed? For the eight-vertex minimally rigid graph G160, Daniel Kanaan proves that the maximum number of regular real embeddings is 160. Three different assignments of squared edge lengths each attain this maximum. The paper also certifies at least 384 regular real embeddings of G448 and at least 1,280 of G1664. Each count uses one length assignment on a labelled graph. Translations and proper rotations are identified, while mirror images count separately. The proof companion provides exact arithmetic checks in Python and formal verification in Lean 4.
+For each graph the theorem identifies that code and asserts the existence of the stated number of placements in real three-space. All vertices in each placement are distinct. Different representatives cannot be carried to each other by a translation and a rotation preserving labels. Reflected placements may therefore contribute separately. Bar crossings are allowed. The differential of the vector of squared lengths is surjective at each representative. This is the full row rank condition for regularity.
 
-**Keywords** — rigidity theory, minimally rigid graphs, real embeddings, spatial graph realizations, distance geometry, bar-and-joint frameworks, computer-assisted proofs, Lean 4.
+These are lower bounds. They leave open how many additional regular or singular classes exist. There is no constraint on the longest to shortest bar ratio. There is no separate target here for generic minimal rigidity, the sharp G160 count, the gluing theorem, growth rates or any other graph family.
 
-[Résumé en français](README.fr.md)
+## Proof structure
 
-## Results in the preprint
+[Solution.lean](DKRealBounds/Solution.lean) repeats the statements and discharges their proofs through four graph-specific modules. The code identities are computed in Lean. In the geometric argument, a fixed triangular frame removes translations and rotations. Exact integer inequalities certify a contraction inside each candidate box and regularity of its root. The construction certifies 208, 720, 2,272 and 7,424 boxes respectively. Separation, injectivity, the frame and a reflection argument yield two inequivalent classes per box. The fixed squared lengths in each theorem are compared directly with the corresponding formal metric. Candidate centres and matrices are inputs to the proof and undergo the stated checks.
 
-| Label | Graph code (paper convention) | Vertices | Regular real embeddings |
-|---|---:|---:|---:|
-| G160 | 49724126 | 8 | exactly 160 at maximum |
-| G448 | 4076665507 | 9 | at least 384 |
-| G1664 | 4894450217603 | 10 | at least 1,280 |
+The only allowed axioms are `propext`, `Quot.sound` and `Classical.choice`. The four intentional holes in the independent Challenge are statement placeholders. Solution imports the proof modules and has no dependency on Challenge.
 
-The vertices are labelled and the edge lengths are fixed within each witness. Translations and proper rotations are identified; distinct reflected embeddings are counted separately. The three eight-vertex assignments each attain the regular maximum. The lower bounds for the nine- and ten-vertex graphs are not claims of their optimality. Gluing along a tetrahedron gives at least 2 × 640^k regular real classes on 4 + 6k vertices.
+## Sources and scope
 
-## Verification and scope
+The results correspond to rows 2–5 of Theorem 1 of Daniel Kanaan's draft *Regular real embeddings of five minimally rigid graphs in three dimensions*. The public [preceding paper](https://hexagonmath.org/2612.05997v2) gives 384 and 1,280 for the first two graphs. The new witnesses are different. H11 and H12 enter in the draft. The Lean work adapts parts of the [earlier formal companion](https://doi.org/10.5281/zenodo.25529634), with kernel reduction for the finite checks. The [G160 port](https://github.com/cedredany-cyber/spatial-rigidity-v4/tree/f15cc6b196aac7db999d1b243eb830e3f7479855) provided a packaging example. Earlier G1664 constructions by I. Besevic are cited in the metadata for comparison. Priority and novelty remain unverified.
 
-The preprint supplies the exact squared lengths and 1,072 integer box centres across five witnesses. The companion provides Python arithmetic checks and Lean 4.36.0 / Mathlib v4.36.0 formal statements and checks. Concrete finite certificates use compiled evaluation (native_decide); see the companion documentation and axiom lists. These are computer-assisted checks, not independent human peer review.
+Daniel Kanaan conceived and directed the project, proposed investigations of symmetry, volume, transfer and scale, guided changes of representation, and set the verification requirements. Under his direction OpenAI ChatGPT and Codex developed constructions and proof arguments, carried out numerical searches, wrote and tested Lean code and certificates, and assisted with writing and packaging. Independent scientific review remains outstanding.
 
-## Contributions
+## Reproduction and rights
 
-Daniel Kanaan conceived and directed the project, proposed changes of geometric representation, symmetry and volume-based approaches, guided generalization and required formal verification. His previous work on Grassmann–Cayley singularity analysis informed the approach ([Kanaan et al., 2009](https://doi.org/10.1109/TRO.2009.2017132)).
+The pinned toolchain is Lean 4.36.0 with the matching Mathlib release. From this branch, use `lake build DKRealBounds` and the official sandboxed Comparator with `comparator-four-bounds.json`. Palomar additionally requires independent kernel replay. Local build success alone cannot establish acceptance.
 
-ChatGPT contributed substantially to the mathematical constructions, proofs, numerical experiments, literature research, code, formalization and drafting, as described in the manuscript.
+The [comparison configuration](comparator-four-bounds.json) covers precisely the four lower bounds above. The G160 formalization has its own [pinned version](https://github.com/cedredany-cyber/spatial-rigidity-v4/tree/f15cc6b196aac7db999d1b243eb830e3f7479855).
 
-## Access and licence
+Local Lean checks covered 305,712 strict inequalities on 10,624 boxes. The four targets passed local declaration comparison and axiom checks. This repository makes no claim of registration by Palomar or independent mathematical review.
 
-The preprint and the companion archive remain at their respective authoritative records. Consult their displayed licences and terms. The underlying manuscript, source code and proof archive are not redistributed or relicensed by this index. No MIT, GPL, Apache or other open-source licence is granted for those works by this repository. GitHub's applicable terms govern the index itself.
+## License and attribution
 
-Please cite the preprint and the version-specific proof record when discussing or reproducing these results. Mathematical questions and reports of errors are welcome. No new or unpublished research is included here.
-
-## More work by Daniel Kanaan
-
-[Convex polytopes from edge lengths and normal cone masses](https://hexagonmath.org/2612.08003v1) · [Lean proofs on GitHub](https://github.com/cedredany-cyber/winter-polytopes)
-
-[All preprints on Hexagon](https://hexagonmath.org/users/user_a40399c6-9101-4e17-8327-a3421d6d1769)
+Copyright © 2026 Daniel Kanaan. Daniel Kanaan licenses his contributions to this Lean formalization under [CC BY-NC-SA 4.0](LICENSE). Please attribute Daniel Kanaan, cite the revision used, link to the [license](https://creativecommons.org/licenses/by-nc-sa/4.0/), and indicate any changes. The licenses of the paper, earlier releases and third-party dependencies remain unchanged.
