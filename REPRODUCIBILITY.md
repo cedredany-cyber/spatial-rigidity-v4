@@ -17,3 +17,5 @@ The independent statement file is expected to warn about four proof placeholders
 | H12 | 7,424 | 222,720 |
 
 The certificates supply candidate centres and integer matrices. Lean checks the inequalities, separation and geometric hypotheses. No external generator is required for verification. The results are lower bounds at fixed squared lengths. The [v2 reproduction guide](https://github.com/cedredany-cyber/spatial-rigidity-v4/blob/50bb57c34799570268656ab42b8c0ce915bae0ee/REPRODUCIBILITY.md) describes the earlier data.
+
+The [full preflight workflow](.github/workflows/four-bounds.yml) calls a pinned revision of PalomarSubmission in read-only mode. Its result applies to the specific commit tested. It does not submit the project to the registry.
