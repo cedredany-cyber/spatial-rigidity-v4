@@ -1,0 +1,18 @@
+name: Palomar full preflight for four spatial bounds
+on:
+  push:
+    branches: [palomar-four-bounds]
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    if: github.repository == 'cedredany-cyber/spatial-rigidity-v4' && github.ref == 'refs/heads/palomar-four-bounds' && startsWith(github.event.head_commit.message, 'Run Palomar preflight on four spatial bounds')
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
+      request_id: fourbounds01
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator-four-bounds.json","authorization_relationship":"I have approval from a responsible author or maintainer"}'
