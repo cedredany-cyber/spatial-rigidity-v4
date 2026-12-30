@@ -1,25 +1,20 @@
-# Réalisations réelles régulières de trois graphes minimalement rigides en dimension trois
+# Quatre bornes inférieures pour des graphes rigides dans l’espace
 
-Daniel Kanaan, chercheur indépendant, France — [ORCID](https://orcid.org/0009-0006-5641-1345).
+Daniel Kanaan, chercheur indépendant. [ORCID](https://orcid.org/0009-0006-5641-1345)
 
-- [Prépublication sur Hexagon (v2)](https://hexagonmath.org/2612.05997v2)
-- [Archive de preuves sur Zenodo (version 4)](https://doi.org/10.5281/zenodo.25529634)
-- [Reproduction en Python et Lean (anglais)](REPRODUCIBILITY.md)
+Cette branche rassemble les preuves Lean de quatre résultats du projet de révision 3. La [prépublication v2](https://hexagonmath.org/2612.05997v2) et le [supplément v4](https://doi.org/10.5281/zenodo.25529634) restent consultables dans leurs versions d’origine.
 
-## Résumé
+| Graphe | Sommets | Barres | Classes au moins |
+|---|---:|---:|---:|
+| G448 | 9 | 21 | 416 |
+| G1664 | 10 | 24 | 1 440 |
+| H11 | 11 | 27 | 4 544 |
+| H12 | 12 | 30 | 14 848 |
 
-Combien de formes distinctes un graphe rigide peut-il prendre dans l’espace quand on fixe la longueur de chaque arête ? Pour G160, un graphe minimalement rigide à huit sommets, Daniel Kanaan établit que le nombre maximal de réalisations réelles régulières est de 160. Trois jeux de longueurs au carré atteignent chacun ce maximum. L’article certifie aussi au moins 384 réalisations pour G448 et au moins 1 280 pour G1664. Chaque décompte porte sur un seul jeu de longueurs et des sommets étiquetés. On identifie les translations et les rotations propres et on compte séparément les images miroir. L’archive de preuves contient des contrôles arithmétiques en Python et une vérification formelle en Lean 4.
+Pour chaque graphe, un seul jeu de longueurs permet d’obtenir le nombre indiqué de placements réels, injectifs et réguliers. Les sommets sont étiquetés. On identifie les rotations et les translations. Les images par réflexion comptent séparément. Ces résultats laissent ouverte la possibilité d’autres classes. G160 et le théorème de recollement ont une portée distincte.
 
-**Mots-clés** — théorie de la rigidité, graphes minimalement rigides, réalisations réelles, plongements en dimension trois, géométrie des distances, systèmes de barres et articulations, preuves assistées par ordinateur, Lean 4.
+Daniel Kanaan a conçu et dirigé le projet. Il a guidé le choix des représentations, des questions de symétrie, de transfert et d’échelle ainsi que les exigences de vérification. Sous sa direction, ChatGPT et Codex ont contribué aux recherches numériques, aux constructions, aux arguments, au code Lean, aux certificats, aux tests et à la rédaction. Une expertise scientifique indépendante reste à obtenir.
 
-La vérification formelle a des dépendances de calcul explicitées dans l'archive de preuves. [Article et résultats en anglais](README.md)
+[Énoncés](DKRealBounds/Challenge.lean) · [Démonstrations](DKRealBounds/Solution.lean) · [Reproduction](REPRODUCIBILITY.md)
 
-Le projet a été conçu et dirigé par Daniel Kanaan, notamment à partir de ses recherches antérieures sur les singularités et l'algèbre de Grassmann-Cayley. ChatGPT a contribué substantiellement aux constructions, preuves, calculs, programmes, formalisation et rédaction. Voir l'article pour la déclaration complète.
-
-Ce dépôt est un index de références, non une nouvelle publication et non une redistribution des fichiers de preuves. Les licences applicables sont celles des notices d'origine et les conditions du service. Les travaux non publiés n'y figurent pas.
-
-## Autres travaux de Daniel Kanaan
-
-[Reconstruction des polytopes convexes](https://hexagonmath.org/2612.08003v1) · [Preuves Lean sur GitHub](https://github.com/cedredany-cyber/winter-polytopes)
-
-[Toutes les prépublications sur Hexagon](https://hexagonmath.org/users/user_a40399c6-9101-4e17-8327-a3421d6d1769)
+Les contributions de Daniel Kanaan à cette formalisation sont diffusées sous [CC BY-NC-SA 4.0](LICENSE). Les conditions de la prépublication et des autres versions sont inchangées.

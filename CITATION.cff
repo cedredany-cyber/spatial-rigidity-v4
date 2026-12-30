@@ -1,41 +1,11 @@
 cff-version: 1.2.0
-message: "Please cite the Hexagon preprint and the Zenodo proof companion when using these results."
-title: "Regular real embeddings of three minimally rigid graphs in three dimensions"
+message: "Please cite this Lean formalization with its exact Git revision. The earlier paper and companion are cited in the README."
+type: software
+title: "Lower bounds for regular real placements of four labelled graphs in three dimensions"
 authors:
   - family-names: Kanaan
     given-names: Daniel
     orcid: "https://orcid.org/0009-0006-5641-1345"
-version: "4"
 repository-code: "https://github.com/cedredany-cyber/spatial-rigidity-v4"
-url: "https://hexagonmath.org/2612.05997v2"
-abstract: "Bibliographic index and reproduction guide for Daniel Kanaan's preprint on regular real embeddings of G160, G448 and G1664 in three dimensions."
-keywords:
-  - rigidity theory
-  - minimally rigid graphs
-  - real embeddings
-  - spatial graph realizations
-  - distance geometry
-  - bar-and-joint frameworks
-  - computer-assisted proofs
-  - Lean 4
-preferred-citation:
-  abstract: >-
-    How many distinct shapes can a rigid graph have in three dimensions when all its edge lengths are fixed? For the eight-vertex minimally rigid graph G160, Daniel Kanaan proves that the maximum number of regular real embeddings is 160. Three different assignments of squared edge lengths each attain this maximum. The paper also certifies at least 384 regular real embeddings of G448 and at least 1,280 of G1664. Each count uses one length assignment on a labelled graph. Translations and proper rotations are identified, while mirror images count separately. The proof companion provides exact arithmetic checks in Python and formal verification in Lean 4.
-  keywords:
-    - rigidity theory
-    - minimally rigid graphs
-    - real embeddings
-    - spatial graph realizations
-    - distance geometry
-    - bar-and-joint frameworks
-    - computer-assisted proofs
-    - Lean 4
-  type: article
-  title: "Regular real embeddings of three minimally rigid graphs in three dimensions"
-  authors:
-    - family-names: Kanaan
-      given-names: Daniel
-      orcid: "https://orcid.org/0009-0006-5641-1345"
-  year: 2026
-  url: "https://hexagonmath.org/2612.05997v2"
-  notes: "Preprint, hexagon:2612.05997v2. Proof companion: https://doi.org/10.5281/zenodo.25529634."
+url: "https://github.com/cedredany-cyber/spatial-rigidity-v4/tree/palomar-four-bounds"
+license: CC-BY-NC-SA-4.0
