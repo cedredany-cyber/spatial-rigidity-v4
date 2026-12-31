@@ -1,7 +1,26 @@
-# Regular real embeddings of three minimally rigid graphs in three dimensions
+# Regular real embeddings of five minimally rigid graphs in three dimensions
 
-**Daniel Kanaan** — Independent researcher, France  
-[ORCID 0009-0006-5641-1345](https://orcid.org/0009-0006-5641-1345)
+**Daniel Kanaan** · [ORCID](https://orcid.org/0009-0006-5641-1345) · [Français](README.fr.md)
+
+[Hexagon 2612.05997v3](https://hexagonmath.org/2612.05997v3) · [PDF](2612.05997v3.pdf) · [Source ZIP](2612.05997v3.zip) · [BibTeX](2612.05997v3.bib) · [SHA-256](SHA256-HEXAGON.txt)
+
+The PDF and source archive reproduce the public Hexagon files. The [record](https://hexagonmath.org/2612.05997v3) documents AI use, human review and distribution terms (HEX NOAI 1.0). No additional licence is granted for these files. Run `sha256sum -c SHA256-HEXAGON.txt` from this directory to verify both files.
+
+## Version 3 · 30 December 2026
+
+The count identifies translations and proper rotations. Reflections count separately. Each lower bound uses one assignment of lengths on a labelled graph.
+
+| Graph | Vertices | Regular real embeddings |
+|---|---:|---:|
+| G160 | 8 | maximum 160 |
+| G448 | 9 | ≥ 416 |
+| G1664 | 10 | ≥ 1,440 |
+| H11 | 11 | ≥ 4,544 |
+| H12 | 12 | ≥ 14,848 |
+
+[Lean sources for the four lower bounds](https://github.com/cedredany-cyber/spatial-rigidity-v4/tree/56bef502a999693363319f205875028d23b03fd3) · [Citation](CITATION.cff). The four lower bounds leave optimality open. No independent certification is claimed.
+
+## Historical guide for version 2
 
 This guide links the second Hexagon version of the preprint to version 4 of the proof archive.
 
@@ -40,7 +59,7 @@ ChatGPT contributed substantially to the mathematical constructions, proofs, num
 
 ## Access and licence
 
-The preprint and the companion archive remain at their respective authoritative records. Consult their displayed licences and terms. The underlying manuscript, source code and proof archive are not redistributed or relicensed by this index. No MIT, GPL, Apache or other open-source licence is granted for those works by this repository. GitHub's applicable terms govern the index itself.
+The preprint and the companion archive remain at their respective authoritative records. Consult their displayed licences and terms. The version 4 proof archive is available from Zenodo. No MIT, GPL, Apache or other open-source licence is granted for those works by this repository. GitHub's applicable terms govern the index itself.
 
 Please cite the preprint and the version-specific proof record when discussing or reproducing these results. Mathematical questions and reports of errors are welcome. No new or unpublished research is included here.
 

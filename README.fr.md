@@ -1,4 +1,11 @@
-# Réalisations réelles régulières de trois graphes minimalement rigides en dimension trois
+# Réalisations réelles régulières de cinq graphes minimalement rigides en dimension trois
+
+[Version 3 sur Hexagon](https://hexagonmath.org/2612.05997v3) · [PDF](2612.05997v3.pdf) · [Sources](2612.05997v3.zip) · [English](README.md)
+
+Le maximum de G160 reste 160. La V3 établit des bornes inférieures de 416 pour G448, 1 440 pour G1664, 4 544 pour H11 et 14 848 pour H12. Leur optimalité reste ouverte. [Sources Lean des quatre bornes](https://github.com/cedredany-cyber/spatial-rigidity-v4/tree/56bef502a999693363319f205875028d23b03fd3). Le DOI Zenodo cité ci-dessous concerne les certificats antérieurs.
+
+## Guide historique de la V2
+
 
 Daniel Kanaan, chercheur indépendant, France — [ORCID](https://orcid.org/0009-0006-5641-1345).
 
@@ -16,7 +23,7 @@ La vérification formelle a des dépendances de calcul explicitées dans l'archi
 
 Le projet a été conçu et dirigé par Daniel Kanaan, notamment à partir de ses recherches antérieures sur les singularités et l'algèbre de Grassmann-Cayley. ChatGPT a contribué substantiellement aux constructions, preuves, calculs, programmes, formalisation et rédaction. Voir l'article pour la déclaration complète.
 
-Ce dépôt est un index de références, non une nouvelle publication et non une redistribution des fichiers de preuves. Les licences applicables sont celles des notices d'origine et les conditions du service. Les travaux non publiés n'y figurent pas.
+ Les licences applicables sont celles des notices d'origine et les conditions du service. Les travaux non publiés n'y figurent pas.
 
 ## Autres travaux de Daniel Kanaan
 
