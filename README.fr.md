@@ -10,12 +10,12 @@ Le maximum de G160 reste 160. La V3 établit des bornes inférieures de 416 pour
 Daniel Kanaan, chercheur indépendant, France — [ORCID](https://orcid.org/0009-0006-5641-1345).
 
 - [Prépublication sur Hexagon (v2)](https://hexagonmath.org/2612.05997v2)
-- [Archive de preuves sur Zenodo (version 4)](https://doi.org/10.5281/zenodo.25529634)
+- [Archive de preuves sur Zenodo (version 4)](https://doi.org/10.5281/zenodo.25529634) : notice et DOI publics, accès aux fichiers actuellement restreint.
 - [Reproduction en Python et Lean (anglais)](REPRODUCIBILITY.md)
 
 ## Résumé
 
-Combien de formes distinctes un graphe rigide peut-il prendre dans l’espace quand on fixe la longueur de chaque arête ? Pour G160, un graphe minimalement rigide à huit sommets, Daniel Kanaan établit que le nombre maximal de réalisations réelles régulières est de 160. Trois jeux de longueurs au carré atteignent chacun ce maximum. L’article certifie aussi au moins 384 réalisations pour G448 et au moins 1 280 pour G1664. Chaque décompte porte sur un seul jeu de longueurs et des sommets étiquetés. On identifie les translations et les rotations propres et on compte séparément les images miroir. L’archive de preuves contient des contrôles arithmétiques en Python et une vérification formelle en Lean 4.
+Combien de formes distinctes un graphe rigide peut-il prendre dans l’espace quand on fixe la longueur de chaque arête ? Pour G160, un graphe minimalement rigide à huit sommets, la prépublication établit que le nombre maximal de réalisations réelles régulières est de 160. Trois jeux de longueurs au carré atteignent chacun ce maximum. L’article certifie aussi au moins 384 réalisations pour G448 et au moins 1 280 pour G1664. Chaque décompte porte sur un seul jeu de longueurs et des sommets étiquetés. On identifie les translations et les rotations propres et on compte séparément les images miroir. L’archive de preuves contient des contrôles arithmétiques en Python et une vérification formelle en Lean 4.
 
 **Mots-clés** — théorie de la rigidité, graphes minimalement rigides, réalisations réelles, plongements en dimension trois, géométrie des distances, systèmes de barres et articulations, preuves assistées par ordinateur, Lean 4.
 

@@ -31,7 +31,7 @@ This guide links the second Hexagon version of the preprint to version 4 of the 
 
 ## Abstract
 
-How many distinct shapes can a rigid graph have in three dimensions when all its edge lengths are fixed? For the eight-vertex minimally rigid graph G160, Daniel Kanaan proves that the maximum number of regular real embeddings is 160. Three different assignments of squared edge lengths each attain this maximum. The paper also certifies at least 384 regular real embeddings of G448 and at least 1,280 of G1664. Each count uses one length assignment on a labelled graph. Translations and proper rotations are identified, while mirror images count separately. The proof companion provides exact arithmetic checks in Python and formal verification in Lean 4.
+How many distinct shapes can a rigid graph have in three dimensions when all its edge lengths are fixed? For the eight-vertex minimally rigid graph G160, the preprint establishes that the maximum number of regular real embeddings is 160. Three different assignments of squared edge lengths each attain this maximum. The paper also certifies at least 384 regular real embeddings of G448 and at least 1,280 of G1664. Each count uses one length assignment on a labelled graph. Translations and proper rotations are identified, while mirror images count separately. The proof companion provides exact arithmetic checks in Python and formal verification in Lean 4.
 
 **Keywords** — rigidity theory, minimally rigid graphs, real embeddings, spatial graph realizations, distance geometry, bar-and-joint frameworks, computer-assisted proofs, Lean 4.
 
@@ -59,7 +59,7 @@ ChatGPT contributed substantially to the mathematical constructions, proofs, num
 
 ## Access and licence
 
-The preprint and the companion archive remain at their respective authoritative records. Consult their displayed licences and terms. The version 4 proof archive is available from Zenodo. No MIT, GPL, Apache or other open-source licence is granted for those works by this repository. GitHub's applicable terms govern the index itself.
+The preprint and the companion archive remain at their respective authoritative records. Consult their displayed licences and terms. The version 4 proof archive is deposited on Zenodo; the record and DOI remain public, but access to the files is currently restricted. No MIT, GPL, Apache or other open-source licence is granted for those works by this repository. GitHub's applicable terms govern the index itself.
 
 Please cite the preprint and the version-specific proof record when discussing or reproducing these results. Mathematical questions and reports of errors are welcome. No new or unpublished research is included here.
 
